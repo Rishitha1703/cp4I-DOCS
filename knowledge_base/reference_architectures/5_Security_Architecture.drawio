@@ -1,0 +1,109 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36" version="29.6.1">
+  <diagram id="page5" name="5. Security Architecture">
+    <mxGraphModel dx="1964" dy="1053" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1400" pageHeight="1000" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=18;fontStyle=1;" value="SBI Bank - Security Architecture" vertex="1">
+          <mxGeometry height="40" width="1200" x="100" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="3" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=14;fontStyle=1;" value="Defense in Depth - Multi-Layer Security Model" vertex="1">
+          <mxGeometry height="30" width="1200" x="100" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="4" parent="1" style="ellipse;shape=cloud;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;fontSize=14;" value="Internet" vertex="1">
+          <mxGeometry height="100" width="180" x="50" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="5" parent="1" style="swimlane;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontStyle=1;fontSize=13;startSize=35;" value="Layer 1: Perimeter Security" vertex="1">
+          <mxGeometry height="140" width="1000" x="300" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="6" parent="5" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontStyle=1;fontSize=10;align=center;" value="WAF&#xa;Web Application&#xa;Firewall" vertex="1">
+          <mxGeometry height="70" width="200" x="30" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="7" parent="5" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontStyle=1;fontSize=10;align=center;" value="DDoS Protection&#xa;Traffic Filtering&#xa;Rate Limiting" vertex="1">
+          <mxGeometry height="70" width="200" x="270" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="8" parent="5" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontStyle=1;fontSize=10;align=center;" value="IP Whitelisting&#xa;Geo-blocking&#xa;Access Control" vertex="1">
+          <mxGeometry height="70" width="200" x="510" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="9" parent="5" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontStyle=1;fontSize=10;align=center;" value="SSL/TLS Termination&#xa;Certificate Management&#xa;Cipher Suites" vertex="1">
+          <mxGeometry height="70" width="200" x="750" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="10" parent="1" style="swimlane;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontStyle=1;fontSize=13;startSize=35;" value="Layer 2: Network Security" vertex="1">
+          <mxGeometry height="140" width="1000" x="300" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="11" parent="10" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontStyle=1;fontSize=10;align=center;" value="DMZ Segmentation&#xa;Network Isolation&#xa;VLAN Separation" vertex="1">
+          <mxGeometry height="70" width="200" x="30" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="12" parent="10" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontStyle=1;fontSize=10;align=center;" value="Network Policies&#xa;Pod-to-Pod Security&#xa;Ingress/Egress Rules" vertex="1">
+          <mxGeometry height="70" width="200" x="270" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="13" parent="10" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontStyle=1;fontSize=10;align=center;" value="Firewall Rules&#xa;Port Restrictions&#xa;Protocol Filtering" vertex="1">
+          <mxGeometry height="70" width="200" x="510" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="14" parent="10" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontStyle=1;fontSize=10;align=center;" value="VPN / Private Link&#xa;Secure Connectivity&#xa;Encrypted Tunnels" vertex="1">
+          <mxGeometry height="70" width="200" x="750" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="15" parent="1" style="swimlane;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;fontSize=13;startSize=35;" value="Layer 3: Authentication &amp; Authorization" vertex="1">
+          <mxGeometry height="140" width="1000" x="300" y="450" as="geometry" />
+        </mxCell>
+        <mxCell id="16" parent="15" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;fontSize=10;align=center;" value="LDAP Integration&#xa;Active Directory&#xa;User Management" vertex="1">
+          <mxGeometry height="70" width="200" x="30" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="17" parent="15" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;fontSize=10;align=center;" value="OAuth 2.0 / OIDC&#xa;Token-based Auth&#xa;SSO Integration" vertex="1">
+          <mxGeometry height="70" width="200" x="270" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="18" parent="15" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;fontSize=10;align=center;" value="RBAC&#xa;Role-Based Access&#xa;Permission Management" vertex="1">
+          <mxGeometry height="70" width="200" x="510" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="19" parent="15" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;fontSize=10;align=center;" value="MFA&#xa;Multi-Factor Auth&#xa;2FA / Biometric" vertex="1">
+          <mxGeometry height="70" width="200" x="750" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="20" parent="1" style="swimlane;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontStyle=1;fontSize=13;startSize=35;" value="Layer 4: Data Security" vertex="1">
+          <mxGeometry height="140" width="1000" x="300" y="620" as="geometry" />
+        </mxCell>
+        <mxCell id="21" parent="20" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontStyle=1;fontSize=10;align=center;" value="TLS 1.3 Encryption&#xa;In-Transit Security&#xa;End-to-End Encryption" vertex="1">
+          <mxGeometry height="70" width="200" x="30" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="22" parent="20" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontStyle=1;fontSize=10;align=center;" value="Data at Rest Encryption&#xa;AES-256&#xa;Key Management" vertex="1">
+          <mxGeometry height="70" width="200" x="270" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="23" parent="20" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontStyle=1;fontSize=10;align=center;" value="Secret Management&#xa;Vault Integration&#xa;Credential Rotation" vertex="1">
+          <mxGeometry height="70" width="200" x="510" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="24" parent="20" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontStyle=1;fontSize=10;align=center;" value="Data Masking&#xa;Tokenization&#xa;PII Protection" vertex="1">
+          <mxGeometry height="70" width="200" x="750" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="25" parent="1" style="swimlane;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontStyle=1;fontSize=13;startSize=35;" value="Layer 5: Compliance &amp; Audit" vertex="1">
+          <mxGeometry height="140" width="1000" x="300" y="790" as="geometry" />
+        </mxCell>
+        <mxCell id="26" parent="25" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontStyle=1;fontSize=10;align=center;" value="PCI-DSS Compliance&#xa;Payment Security&#xa;Card Data Protection" vertex="1">
+          <mxGeometry height="70" width="200" x="30" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="27" parent="25" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontStyle=1;fontSize=10;align=center;" value="FFIEC Compliance&#xa;Banking Regulations&#xa;Risk Management" vertex="1">
+          <mxGeometry height="70" width="200" x="270" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="28" parent="25" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontStyle=1;fontSize=10;align=center;" value="Audit Logging&#xa;Activity Tracking&#xa;Compliance Reports" vertex="1">
+          <mxGeometry height="70" width="200" x="510" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="29" parent="25" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontStyle=1;fontSize=10;align=center;" value="Security Monitoring&#xa;SIEM Integration&#xa;Threat Detection" vertex="1">
+          <mxGeometry height="70" width="200" x="750" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="30" edge="1" parent="1" source="4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=3;fontSize=11;" target="6" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="31" edge="1" parent="1" source="5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;fontSize=11;entryX=0.5;entryY=0;exitX=0.5;exitY=1;" target="10" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="32" edge="1" parent="1" source="10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;fontSize=11;entryX=0.5;entryY=0;exitX=0.5;exitY=1;" target="15" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="33" edge="1" parent="1" source="15" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;fontSize=11;entryX=0.5;entryY=0;exitX=0.5;exitY=1;" target="20" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="34" edge="1" parent="1" source="20" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;fontSize=11;entryX=0.5;entryY=0;exitX=0.5;exitY=1;" target="25" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
